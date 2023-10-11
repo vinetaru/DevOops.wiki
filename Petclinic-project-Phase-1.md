@@ -34,7 +34,6 @@ https://github.com/FitaUser/final_work
 #### Customer preferences:
 
 
-
 |Preferable functions ⚒️ |
 |------------|
 |1.Register pet in official pet register|
@@ -60,6 +59,9 @@ https://github.com/FitaUser/final_work
 
 ***
 
+# Github repository available here: 
+
+https://github.com/vinetaru/DevOops?search=1
 
 
 
