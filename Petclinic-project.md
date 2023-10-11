@@ -9,3 +9,8 @@
 *  Līga Bērziņa - documentation specialist
 
 ### Date: 11/10/2023
+
+***
+# Definition of Tasks
+
+https://github.com/FitaUser/final_work
