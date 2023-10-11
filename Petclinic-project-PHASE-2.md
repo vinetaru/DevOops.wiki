@@ -6,4 +6,10 @@ RAM: ...
 
 Storage: S3 bucket
 
+Monitoring:
+
+Version control: 
 ...
+
+# Infrastructure architecture
+
