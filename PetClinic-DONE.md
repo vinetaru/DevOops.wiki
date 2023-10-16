@@ -6,7 +6,8 @@
 |2. Create shared repository in Github | DONE |
 |3. Adde participants to repository | DONE |
 |4. Split tasks and roles between participants | DONE |
-|5. Adde Readme file with project description and instructions | DONE |
+|5. Add Readme file with project description and instructions | DONE |
+|6. Describe infrastruccture, using row.io. | DONE |
 
 # Done from Phase 2: Infrastructure
 
